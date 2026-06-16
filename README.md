@@ -21,19 +21,21 @@
 </p>
 
 ## 📖 Contents
-- [Books](#books)
-- [Blogs](#blogs)
-- [Videos](#videos)
+- [Resources](#resources)
+    - [Books](#books)
+    - [Blogs](#blogs)
+    - [Videos](#videos)
 - [My Other Awesome Lists](#my-other-awesome-lists)
 - [Contributing](#contributing)
 - [Contributors](#contributors)
+
+## Resources
 
 ### Books
 * [The Book of F#: Breaking Free with Managed Functional Programming](https://www.amazon.com/Book-Breaking-Managed-Functional-Programming-ebook/dp/B00IZNQULW)
 
 ### Blogs
-
-- [F# Weekly by Sergey Tihon](https://sergeytihon.com/category/f-weekly/)
+* [F# Weekly by Sergey Tihon](https://sergeytihon.com/category/f-weekly/)
 
 ### Videos
 * ["Why Functional Programming Doesn't Matter" by Sebastian Funk](https://www.youtube.com/watch?v=kZ1P8cHN3pY)
@@ -51,5 +53,8 @@ You can access the my other awesome lists [here](https://cyberthreatdefence.com/
 
 ### Contributors
 [Thanks goes to these contributors](https://github.com/cybersecurity-dev/awesome-fsharp-language-resources/graphs/contributors)!
+
+### License
+[![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](http://creativecommons.org/publicdomain/zero/1.0)
 
 [🔼 Back to top](#awesome-f-language-resources-)
