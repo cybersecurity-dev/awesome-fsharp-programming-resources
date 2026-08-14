@@ -32,7 +32,9 @@
 ## Resources
 
 ### Books
-* [The Book of F#: Breaking Free with Managed Functional Programming](https://www.amazon.com/Book-Breaking-Managed-Functional-Programming-ebook/dp/B00IZNQULW)
+* [The Book of F#: Breaking Free with Managed Functional Programming](https://www.amazon.com/Book-Breaking-Managed-Functional-Programming/dp/1593275528)
+* [F# in Action](https://www.amazon.com/F-Action-Isaac-Abraham/dp/1633439534)
+* [Get Programming with F#: A guide for .NET developers](https://www.amazon.com/Get-Programming-guide-NET-developers/dp/1617293997)
 
 ### Blogs
 * [F# Weekly by Sergey Tihon](https://sergeytihon.com/category/f-weekly/)
