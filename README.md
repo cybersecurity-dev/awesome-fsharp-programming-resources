@@ -85,6 +85,50 @@ timeline
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
 
+```mermaid
+gantt
+    title F# Learning Steps - 6-Month Roadmap
+    dateFormat YYYY-MM-DD
+    axisFormat %b %d
+
+    section Month 1: Foundations
+    Weeks 1-2 - Setup, syntax, values and types       :m1a, 2027-01-01, 14d
+    Basic console application                         :milestone, m1b, 2027-01-14, 0d
+    Weeks 3-4 - Functions, immutability and pipelines :m1c, 2027-01-15, 17d
+    Functional data-processing pipeline               :milestone, m1d, 2027-01-31, 0d
+
+    section Month 2: Functional Programming
+    Weeks 5-6 - Collections and higher-order functions :m2a, 2027-02-01, 14d
+    Map-filter-fold exercises completed                :milestone, m2b, 2027-02-14, 0d
+    Weeks 7-8 - Recursion and pattern matching         :m2c, 2027-02-15, 14d
+    Text-parser mini-project                           :milestone, m2d, 2027-02-28, 0d
+
+    section Month 3: Domain Modelling
+    Weeks 9-10 - Records and discriminated unions      :m3a, 2027-03-01, 14d
+    Typed domain model                                  :milestone, m3b, 2027-03-14, 0d
+    Weeks 11-12 - Option, Result and error handling     :m3c, 2027-03-15, 17d
+    Domain-modelling project                            :milestone, m3d, 2027-03-31, 0d
+
+    section Month 4: .NET Development
+    Weeks 13-14 - Modules, classes and interfaces      :m4a, 2027-04-01, 14d
+    Multi-file F# application                           :milestone, m4b, 2027-04-14, 0d
+    Weeks 15-16 - .NET interoperability and async       :m4c, 2027-04-15, 16d
+    Asynchronous .NET API client                        :milestone, m4d, 2027-04-30, 0d
+
+    section Month 5: Testing and Applications
+    Weeks 17-18 - Expecto and FsCheck                  :m5a, 2027-05-01, 14d
+    Unit and property-based test suite                  :milestone, m5b, 2027-05-14, 0d
+    Weeks 19-20 - Application, build and CI pipeline    :m5c, 2027-05-15, 17d
+    Tested application with automated CI                :milestone, m5d, 2027-05-31, 0d
+
+    section Month 6: Advanced Topics
+    Weeks 21-22 - Computation expressions and agents   :m6a, 2027-06-01, 14d
+    Concurrent workflow application                     :milestone, m6b, 2027-06-14, 0d
+    Weeks 23-24 - Quotations, performance and architecture :crit, m6c, 2027-06-15, 15d
+    Profiled advanced F# application                    :milestone, m6d, 2027-06-29, 0d
+    Roadmap completed                                   :milestone, done, final, 2027-06-30, 0d
+```
+
 ## 📖 Contents
 - [Resources](#resources)
     - [Books](#books)
